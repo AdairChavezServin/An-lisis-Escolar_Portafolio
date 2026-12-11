@@ -2,7 +2,7 @@
 
 Base de datos relacional que modela el control académico de una carrera universitaria: estudiantes, profesores, plan de estudios con seriación, grupos, inscripciones y calificaciones. Incluye reglas de integridad aplicadas con restricciones y *triggers*, vistas analíticas, 20 consultas de análisis, optimización con índices y manejo de transacciones.
 
-> Proyecto 3 de 3 de mi portafolio de cálculo actuarial
+> Proyecto 2 de 3 de mi portafolio de cálculo actuarial
 
 ## Resumen ejecutivo
 
@@ -91,10 +91,12 @@ También se verifica que hay 0 inscripciones a materias ya aprobadas y 0 grupos 
 ```
 control-academico/
 ├── README.md
-│   └── Trabajo_Final.sql      # esquema, datos, triggers, vistas, consultas, índices, transacciones
-│   └── crear_base.py          # crea control_academico.db a partir del script SQL
-│   └── Trabajo Final.pdf
-└── control_academico.db       # se genera al ejecutar
+├── sql/
+│   └── Trabajo_Final.sql
+├── src/
+│   └── crear_base.py
+└── docs/
+    └── documento_teorico.md
 ```
 
 ## Requisitos
