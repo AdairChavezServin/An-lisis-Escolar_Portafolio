@@ -141,5 +141,3 @@ control-academico/
 ## Autor
 
 Adair Chávez Servín, Universidad Michoacana de San Nicolás de Hidalgo
-
-[Tu nombre] · [Tu universidad] · [Tu correo o LinkedIn]
