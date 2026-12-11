@@ -2,7 +2,7 @@
 
 Base de datos relacional que modela el control académico de una carrera universitaria: estudiantes, profesores, plan de estudios con seriación, grupos, inscripciones y calificaciones. Incluye reglas de integridad aplicadas con restricciones y *triggers*, vistas analíticas, 20 consultas de análisis, optimización con índices y manejo de transacciones.
 
-> Proyecto 3 de 3 de mi portafolio de ciencia de datos. Perfil: [enlace a tu perfil de GitHub]
+> Proyecto 3 de 3 de mi portafolio de cálculo actuarial
 
 ## Resumen ejecutivo
 
